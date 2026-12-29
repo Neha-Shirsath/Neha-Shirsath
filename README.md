@@ -1,11 +1,11 @@
 
 
-<h1 align="center">Hi 👋, I'm Neha Shirsath</h1>
+<h1 align="center">Hi 👋, I'm Neha</h1>
 <h3 align="center">Full Stack  |  AIML</h3>
 
-- 🌱 I’m currently learning **Frameworks, Artificial Intelligence**
+- 🌱 I’m currently learning **System Design & Artificial Intelligence**
 
-- 💬 Ask me about **HTML, CSS, Javascript, React.js, Python, AI**
+- 💬 Ask me about **HTML, CSS, JavaScript, ReactJs, NodeJs, SQL, Python**
 
 - 📫 How to reach me **nehashirsath308@gmail.com**
 
